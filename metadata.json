@@ -1,4 +1,8 @@
 {
   "name": "Partie 2 : frise d'intensité",
-  "description": "Activité interactive de frise d'intensité et jauge de risque pour comprendre les diisocyanates et leurs risques pour la santé."
+  "description": "Activité interactive de frise d'intensité et jauge de risque pour comprendre les diisocyanates et leurs risques pour la santé.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
 }
